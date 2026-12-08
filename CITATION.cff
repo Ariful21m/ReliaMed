@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use ReliaMed in your research, please cite it as below."
+title: "ReliaMed: Reliability Auditing for Medical AI"
+type: software
+authors:
+  - family-names: Islam
+    given-names: Ariful
+    affiliation: "International University of Business Agriculture and Technology (IUBAT)"
+    orcid: "https://orcid.org/0009-0003-0981-9522"
+version: 0.1.0
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/Ariful21m/ReliaMed"
+url: "https://huggingface.co/spaces/Islamarif/ReliaMed"
+keywords:
+  - medical imaging
+  - calibration
+  - conformal prediction
+  - robustness
+  - explainable AI

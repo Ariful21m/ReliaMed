@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reliamed"
+version = "0.1.0"
+description = "Reliability auditing for medical AI: calibration, conformal prediction, selective prediction, medical-imaging corruptions, segmentation robustness and saliency stability."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ariful Islam", email = "arif122.maa@gmail.com" }]
+keywords = ["medical imaging", "calibration", "uncertainty", "conformal prediction", "robustness",
+            "explainable AI", "trustworthy AI", "MRI"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = ["numpy>=1.22", "scipy>=1.9", "matplotlib>=3.5", "pillow>=9.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+app = ["gradio>=4.40"]
+
+[project.scripts]
+reliamed = "reliamed.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Ariful21m/ReliaMed"
+Demo = "https://huggingface.co/spaces/Islamarif/ReliaMed"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+reliamed = ["data/*.png"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
