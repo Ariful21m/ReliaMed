@@ -2,13 +2,22 @@ cff-version: 1.2.0
 message: "If you use ReliaMed in your research, please cite it as below."
 title: "ReliaMed: Reliability Auditing for Medical AI"
 type: software
+abstract: >-
+  ReliaMed is a lightweight Python toolkit and web app for auditing the reliability of medical imaging
+  models from their predictions alone. It measures calibration (ECE, adaptive and class-wise ECE,
+  Brier score, reliability diagrams) and corrects it with temperature scaling; evaluates selective
+  prediction with risk-coverage curves and AURC; builds split conformal prediction sets (LAC and APS)
+  with coverage reporting; stress-tests models under 12 scanner corruptions at 5 severities, including
+  MRI ghosting, spike, bias field, Rician noise and ultrasound speckle; scores segmentation boundaries
+  with Dice, IoU and HD95; and checks whether saliency explanations stay stable under perturbation.
+  All metrics are tested against hand-computed values (57 tests).
 authors:
   - family-names: Islam
     given-names: Ariful
     affiliation: "International University of Business Agriculture and Technology (IUBAT)"
     orcid: "https://orcid.org/0009-0003-0981-9522"
 version: 0.1.0
-date-released: "2026-12-08"
+date-released: "2026-12-09"
 license: MIT
 repository-code: "https://github.com/Ariful21m/ReliaMed"
 url: "https://huggingface.co/spaces/Islamarif/ReliaMed"
