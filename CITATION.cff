@@ -18,6 +18,7 @@ authors:
     orcid: "https://orcid.org/0009-0003-0981-9522"
 version: 0.1.0
 date-released: "2026-12-09"
+doi: "10.5281/zenodo.25012338"
 license: MIT
 repository-code: "https://github.com/Ariful21m/ReliaMed"
 url: "https://huggingface.co/spaces/Islamarif/ReliaMed"

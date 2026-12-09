@@ -4,6 +4,7 @@
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue)](#install)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Live demo](https://img.shields.io/badge/%F0%9F%A4%97%20live%20demo-Hugging%20Face-yellow)](https://huggingface.co/spaces/Islamarif/ReliaMed)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25012338.svg)](https://doi.org/10.5281/zenodo.25012338)
 
 **Accuracy is not enough for clinical AI.** A medical imaging model must also *know when it might be wrong*,
 stay stable on *noisy or unusual scans*, and give *explanations that don't change for irrelevant reasons*.
@@ -194,10 +195,14 @@ If ReliaMed helps your research, please cite it (see [`CITATION.cff`](CITATION.c
   author  = {Islam, Ariful},
   title   = {ReliaMed: Reliability Auditing for Medical AI},
   year    = {2026},
-  url     = {https://github.com/Ariful21m/ReliaMed},
-  version = {0.1.0}
+  url       = {https://github.com/Ariful21m/ReliaMed},
+  version   = {0.1.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25012338}
 }
 ```
+
+The DOI always resolves to the latest version; each release also has its own DOI on Zenodo.
 
 ## Author
 
